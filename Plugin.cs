@@ -1,5 +1,6 @@
 using BepInEx;
 using BepInEx.Configuration;
+using BepInEx.NET.Common;
 using Common;
 using HarmonyLib;
 using System.IO;
@@ -8,7 +9,7 @@ using System.Timers;
 namespace BepInExTemplate;
 
 [BepInPlugin(PluginInfo.PluginGuid, PluginInfo.PluginName, PluginInfo.PluginVersion)]
-public class Plugin : BepInEx.NetLauncher.Common.BasePlugin
+public class Plugin : BasePlugin
 {
     // Static properties for other classes (e.g., harmony patches) to read
     public static string DrawText { get; private set; } = "Plugin Template";
